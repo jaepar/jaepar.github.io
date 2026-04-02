@@ -1,100 +1,205 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>박재하 | Backend Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
-    <div class="container">
-        <div class="slogan">
-          <h2>
-            서버의 안정성과 보안 측면을 지속적으로 고민하며 개선해 나가는 
-            <br />
-            개발자 박재하입니다
-          </h2>
+  <div class="bg-orb orb-a" aria-hidden="true"></div>
+  <div class="bg-orb orb-b" aria-hidden="true"></div>
+
+  <main class="page">
+    <section class="hero card">
+      <p class="eyebrow">Backend Developer Portfolio</p>
+      <h1>박재하 <span>(Jaeha Park)</span></h1>
+      <p class="headline">성공 케이스보다 실패 시나리오를 먼저 설계하는 백엔드 개발자입니다.</p>
+      <p class="intro">
+        서비스가 복잡해질수록 작은 설계 차이가 장애와 보안 이슈로 이어진다고 믿습니다.
+        기능 구현 이후에도 도메인 구조와 서버 동작을 점검하며, 안정성·성능·운영 관점에서 개선을 반복해왔습니다.
+      </p>
+
+      <div class="hero-metrics">
+        <div>
+          <strong>3+</strong>
+          <span>Production 프로젝트</span>
         </div>
-      
-        <div class="slogan-detail">
-          <p>
-            서비스는 기능이 많아질수록 복잡해지고, 그만큼 작은 설계 차이가 장애와 보안 이슈로 이어질 수 있다고 생각합니다.
-            단순히 기능을 구현하는 것에 그치지 않고, 성능 병목, 장애 가능 지점, 보안 취약점과 같은 요소들을 함께 고민하려 노력해왔습니다.
-            <br /><br />
-            프로젝트 기능 구현 이후에는 도메인 구조와 서버 동작 흐름을 다시 점검하며, 안정적인 서비스 운영을 위한 개선 경험을 쌓았습니다.
-            이러한 경험을 바탕으로, 안정적인 운영과 보안을 고려한 서버 설계를 지속적으로 고민하고 적용해 나가고자 합니다.
-          </p>
+        <div>
+          <strong>5+</strong>
+          <span>팀 활동/튜터링 경험</span>
+        </div>
+        <div>
+          <strong>4</strong>
+          <span>핵심 인프라/품질 영역</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="profile-grid">
+      <article class="card panel">
+        <h2>Contacts</h2>
+        <ul>
+          <li><strong>Email</strong><a href="mailto:pjh6183@naver.com">pjh6183@naver.com</a></li>
+          <li><strong>GitHub</strong><a href="https://github.com/jaepar" target="_blank" rel="noreferrer">github.com/jaepar</a></li>
+        </ul>
+      </article>
+
+      <article class="card panel">
+        <h2>Skills</h2>
+        <ul>
+          <li><strong>Language</strong><span>Java</span></li>
+          <li><strong>Framework</strong><span>Spring MVC, JPA</span></li>
+          <li><strong>DBMS</strong><span>MySQL, Redis</span></li>
+          <li><strong>Infra</strong><span>AWS (EC2, RDS, S3), GitHub Actions, Docker</span></li>
+        </ul>
+      </article>
+
+      <article class="card panel">
+        <h2>Etc</h2>
+        <ul>
+          <li><span>건국대학교(서울) 컴퓨터공학부 졸업 예정</span></li>
+          <li><span>스위프(SWYP) 8기 수료</span></li>
+          <li><span>우리FISA 아카데미 6기</span></li>
+          <li><span>ADsP 자격증 보유</span></li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="card strengths">
+      <h2>Core Strengths</h2>
+      <div class="strength-grid">
+        <article>
+          <h3>Failure-first 설계</h3>
+          <p>정상 흐름보다 실패 시나리오를 먼저 검토해 장애 전파 가능성을 줄이는 설계를 지향합니다.</p>
+        </article>
+        <article>
+          <h3>성능 병목 개선</h3>
+          <p>공간 인덱스, Redis, 반정규화 적용 등 데이터 접근 경로를 개선해 응답 성능을 최적화합니다.</p>
+        </article>
+        <article>
+          <h3>운영/품질 중심 개발</h3>
+          <p>무중단 배포와 품질 지표 관리를 통해 기능 출시 이후의 운영 안정성까지 함께 고려합니다.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="card experience">
+      <h2>Experiences</h2>
+      <ul>
+        <li><time>[2023.03 ~ 2023.06]</time> 건국대학교 알고리즘 동아리 Alkon 동아리원</li>
+        <li><time>[2025.01 ~ 2025.03]</time> 스위프(SWYP) 8기 수료 및 프로젝트 기반 웹 서비스 개발</li>
+        <li><time>[2025.03 ~ 2025.08]</time> 건국대학교 KUIT 서버 파트 부원, 매주 세션 참여 및 과제 수행</li>
+        <li><time>[2025.09 ~ 2026.02]</time> 건국대학교 KUIT 서버 파트 튜터, 스터디 운영 및 코드 리뷰</li>
+        <li><time>[2025.12 ~ 진행중]</time> 우리FISA 아카데미 백엔드 서비스 개발 프로젝트 수행</li>
+      </ul>
+    </section>
+
+    <section class="projects-wrap">
+      <div class="section-head">
+        <h2>Projects</h2>
+        <p>포트폴리오에서 핵심적으로 다룬 프로젝트를 중심으로 구성했습니다.</p>
+      </div>
+
+      <div class="projects">
+        <article class="project-card card">
+          <div class="project-thumb">
+            <img src="img/corkcharge.png" alt="CorkCharge 프로젝트 이미지" />
+          </div>
+          <div class="project-content">
+            <h3>CorkCharge</h3>
+            <p>지도 기반 콜키지 정보 제공 및 요청·예약 플랫폼. 공간 인덱스, Redis, 반정규화 적용으로 성능 개선을 경험했습니다.</p>
+            <div class="project-tags">
+              <span class="tag">WEB</span>
+              <span class="tag">BACKEND</span>
+              <span class="tag">PERFORMANCE</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card card">
+          <div class="project-thumb">
+            <img src="img/U2E.png" alt="U2E 프로젝트 이미지" />
+          </div>
+          <div class="project-content">
+            <h3>UsToEearth (U2E)</h3>
+            <p>이상기후 뉴스 크롤링, 3D 시각화, AI 기반 솔루션/채팅 제공 플랫폼. 무중단 배포와 품질 지표를 함께 관리했습니다.</p>
+            <div class="project-tags">
+              <span class="tag">WEB</span>
+              <span class="tag">AI</span>
+              <span class="tag">CRAWLING</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card card">
+          <div class="project-thumb">
+            <img src="img/Qampus.png" alt="Qampus 프로젝트 이미지" />
+          </div>
+          <div class="project-content">
+            <h3>Qampus</h3>
+            <p>질문/답변 및 자료 공유 기반 학습 커뮤니티. AI 답변, 채택, 학교별 랭킹 시스템으로 신뢰성과 동기부여를 강화했습니다.</p>
+            <div class="project-tags">
+              <span class="tag">WEB</span>
+              <span class="tag">Q&amp;A</span>
+              <span class="tag">AI</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <section class="floating-assistant" id="assistant-ui">
+    <button type="button" id="assistantToggle" class="assistant-fab" aria-controls="assistantPanel" aria-expanded="false" aria-label="LLM Assistant 열기">
+      AI
+    </button>
+
+    <div class="card llm assistant-panel hidden" id="assistantPanel">
+      <div class="llm-head">
+        <div>
+          <h2>Portfolio LLM Assistant</h2>
+          <p>Spring AI + RAG 서버와 연결된 질의 UI입니다.</p>
+        </div>
+        <div class="assistant-head-actions">
+          <span class="badge">RAG Connected</span>
+          <button type="button" id="assistantClose" class="assistant-close" aria-label="LLM Assistant 닫기">닫기</button>
         </div>
       </div>
 
+      <div class="llm-config">
+        <label>
+          API Base URL
+          <input id="apiBase" type="text" value="http://localhost:8080" />
+        </label>
+        <label>
+          Max Results
+          <input id="maxResults" type="number" min="1" max="10" value="3" />
+        </label>
+      </div>
 
-    <div class="projects-wrap">
-        <h2 class="project">프로젝트</h2>
+      <div class="prompt-chips">
+        <button type="button" class="chip">CorkCharge 성능 개선 포인트 요약해줘</button>
+        <button type="button" class="chip">KUIT 튜터 경험이 실무에 준 영향은?</button>
+        <button type="button" class="chip">내 기술 스택을 운영 관점으로 설명해줘</button>
+      </div>
 
-        <section class="projects">
-            <article class="project-card">
-              <div class="project-thumb">
-                <img src="img/corkcharge.png" alt="프로젝트 이미지" />
-              </div>
-          
-              <div class="project-content">
-                <h3 class="project-title">CorkCharge</h3>
-                <p class="project-desc">
-                    지도 기반 콜키지 정보 제공과 요청·예약 기능을 갖춘 웹/앱 플랫폼으로,
-                    공간 인덱스·Redis·반정규화 적용을 통해 성능 개선을 경험한 서비스
-                </p>
-          
-                <div class="project-tags">
-                  <span class="tag">WEB</span>
-                  <span class="tag">BACKEND</span>
-                  <span class="tag">MAP</span>
-                </div>
-              </div>
-            </article>
-          
-            <article class="project-card">
-              <div class="project-thumb">
-                <img src="img/U2E.png" alt="프로젝트 이미지" />
-              </div>
-          
-              <div class="project-content">
-                <h3 class="project-title">U2E</h3>
-                <p class="project-desc">
-                    전 세계 이상기후 뉴스를 크롤링해 3D 지구본 위에 시각화하고, Gemini 기반 솔루션 제공 및 채팅을 지원하는 웹 플랫폼으로, 
-                    무중단 배포와 SonarQube·JaCoCo를 활용해 품질과 안정성을 함께 고려한 서비스
-                </p>
-          
-                <div class="project-tags">
-                  <span class="tag">WEB</span>
-                  <span class="tag">AI</span>
-                  <span class="tag">CRAWLING</span>
-                </div>
-              </div>
-            </article>
-          
-            <article class="project-card">
-              <div class="project-thumb">
-                <img src="img/Qampus.png" alt="프로젝트 이미지" />
-              </div>
-          
-              <div class="project-content">
-                <h3 class="project-title">Qampus</h3>
-                <p class="project-desc">
-                    대학생들이 질문·답변과 자료 공유를 통해 학습을 돕고, AI 답변·채택 및 학교별 랭킹 시스템으로 신뢰성과 동기부여를 강화한 학습 커뮤니티 플랫폼
-                </p>
-          
-                <div class="project-tags">
-                  <span class="tag">WEB</span>
-                  <span class="tag">Q&A</span>
-                  <span class="tag">AI</span>
-                </div>
-              </div>
-            </article>
-          </section>
+      <div class="chat-window" id="chatWindow" aria-label="llm-chat"></div>
+
+      <form class="ask-form" id="askForm">
+        <label for="question" class="sr-only">질문 입력</label>
+        <textarea id="question" name="question" placeholder="포트폴리오에 대해 질문을 입력하세요. 예) U2E에서 내가 맡은 백엔드 역할 정리해줘"></textarea>
+        <div class="ask-actions">
+          <button type="submit" id="submitBtn">질문하기</button>
+          <button type="button" id="clearBtn" class="secondary">대화 비우기</button>
+        </div>
+      </form>
     </div>
+  </section>
 
-
+  <script src="script.js"></script>
 </body>
 </html>
